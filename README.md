@@ -29,7 +29,7 @@
 ## Код скетча (`led_blink.ino`)
 
 ```cpp
-const int ledPin = 8;
+const int ledPin = 13;
 
 void setup() {
   pinMode(ledPin, OUTPUT);
